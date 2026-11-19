@@ -17,5 +17,10 @@ public class Hebra1 extends Thread {
 	public void run() {
 		int valor = Integer.MIN_VALUE;
 		System.out.println("Hoy es" + LocalDate.now() + ". El valor es " + valor + "con el número" + numero);
+		try {
+			wait();
+		} catch (InterruptedException e) {
+			e.printStackTrace();
+		}
 	}
 }
